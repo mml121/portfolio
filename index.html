@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Mohammed M.L — Computer Science & AI student building intelligent systems.">
+  <meta name="description" content="Mohammed M.L — Computer Science & AI student building intelligent systems. Portfolio showcasing projects in AI, quantitative thinking, and web development.">
   <title>Mohammed M.L — Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -45,30 +45,97 @@
 
   <!-- About Section -->
   <section id="about" class="section">
-    <h2 class="section-title">About</h2>
-    <div class="about-content">
+    <h2 class="section-title fade-in">About</h2>
+    <div class="about-content fade-in">
       <p>I'm drawn to problems that sit at the edge of what machines can learn and what markets can reveal. My interest in AI and machine learning grew out of a broader fascination with systems thinking — the same mindset that helped me score in the 99th percentile on JEE Mains. As Vice President of the IT Council at DPS Bangalore South (2023–24), I organized technical initiatives and led teams as Event Head for TechSprint 2022 and 2023. Today, I channel that energy into building projects that bridge theory and application, from atomic orbital visualization to financial portfolio optimization.</p>
     </div>
   </section>
 
   <!-- Projects Section -->
   <section id="projects" class="section">
-    <h2 class="section-title">Projects</h2>
+    <h2 class="section-title fade-in">Projects</h2>
     <div class="projects-grid">
+
+      <article class="project-card">
+        <div class="card-header">
+          <span class="card-number">01</span>
+          <a href="https://github.com/mml121/Wawy" target="_blank" rel="noopener noreferrer" class="card-github" aria-label="View on GitHub">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+        </div>
+        <h3 class="card-title">Wawy</h3>
+        <p class="card-description">Real-time 3D visualization of hydrogen atomic orbitals, rendering quantum mechanical wavefunctions directly in the browser. Translates the Schrodinger equation into interactive, explorable geometry using GPU-accelerated rendering.</p>
+        <ul class="card-highlights">
+          <li>Interactive orbital selection (1s, 2p, 3d, ...)</li>
+          <li>Real-time wavefunction rendering</li>
+          <li>GPU-accelerated via WebGL</li>
+        </ul>
+        <div class="tech-tags">
+          <span class="tag">JavaScript</span>
+          <span class="tag">WebGL</span>
+          <span class="tag">Three.js</span>
+          <span class="tag">Physics</span>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="card-header">
+          <span class="card-number">02</span>
+          <a href="https://github.com/mml121/Portfolio-Optimization" target="_blank" rel="noopener noreferrer" class="card-github" aria-label="View on GitHub">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+        </div>
+        <h3 class="card-title">Portfolio Optimization</h3>
+        <p class="card-description">Quantitative approach to financial portfolio optimization using Modern Portfolio Theory. Implements efficient frontier computation, risk-return analysis, and optimal asset allocation strategies.</p>
+        <ul class="card-highlights">
+          <li>Efficient frontier visualization</li>
+          <li>Sharpe ratio maximization</li>
+          <li>Monte Carlo simulation</li>
+        </ul>
+        <div class="tech-tags">
+          <span class="tag">Python</span>
+          <span class="tag">NumPy</span>
+          <span class="tag">Pandas</span>
+          <span class="tag">Matplotlib</span>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="card-header">
+          <span class="card-number">03</span>
+          <a href="https://github.com/mml121/HandSynth-IAI" target="_blank" rel="noopener noreferrer" class="card-github" aria-label="View on GitHub">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+        </div>
+        <h3 class="card-title">HandSynth-IAI</h3>
+        <p class="card-description">AI-powered hand gesture recognition and synthesis system. Uses computer vision and deep learning to detect, classify, and interpret hand gestures for intuitive human-computer interaction.</p>
+        <ul class="card-highlights">
+          <li>Real-time gesture detection</li>
+          <li>Custom-trained classification model</li>
+          <li>MediaPipe + deep learning pipeline</li>
+        </ul>
+        <div class="tech-tags">
+          <span class="tag">Python</span>
+          <span class="tag">TensorFlow</span>
+          <span class="tag">OpenCV</span>
+          <span class="tag">MediaPipe</span>
+        </div>
+      </article>
+
     </div>
   </section>
 
   <!-- Skills Section -->
   <section id="skills" class="section">
-    <h2 class="section-title">Skills</h2>
+    <h2 class="section-title fade-in">Skills</h2>
     <div class="skills-grid">
     </div>
   </section>
 
   <!-- Contact Section -->
   <section id="contact" class="section">
-    <h2 class="section-title">Contact</h2>
-    <div class="contact-wrapper">
+    <h2 class="section-title fade-in">Contact</h2>
+    <div class="contact-wrapper fade-in">
       <div class="contact-links">
         <a href="mailto:mohammedml.1210@gmail.com" class="contact-item">
           <span>mohammedml.1210@gmail.com</span>

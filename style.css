@@ -296,6 +296,35 @@ h3 {
   border-color: var(--border-hover);
 }
 
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+
+.card-number {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  font-weight: 400;
+  background: var(--bg);
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+}
+
+.card-github {
+  color: var(--text-tertiary);
+  transition: color var(--transition);
+  padding: 6px;
+  border-radius: var(--radius-full);
+}
+
+.card-github:hover {
+  color: var(--text-primary);
+  background: var(--bg);
+}
+
 .card-title {
   font-size: 1.2rem;
   margin-bottom: 0.75rem;
@@ -308,6 +337,32 @@ h3 {
   font-size: 0.875rem;
   margin-bottom: 1rem;
   line-height: 1.7;
+}
+
+.card-highlights {
+  list-style: none;
+  margin-bottom: 1.5rem;
+  padding: 0;
+}
+
+.card-highlights li {
+  color: var(--text-secondary);
+  font-size: 0.825rem;
+  padding: 0.3rem 0;
+  padding-left: 1.25rem;
+  position: relative;
+}
+
+.card-highlights li::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 50%;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--text-secondary);
+  transform: translateY(-50%);
 }
 
 .tech-tags {
@@ -402,6 +457,18 @@ h3 {
   border-top: 1px solid var(--border);
   color: var(--text-tertiary);
   font-size: 0.8rem;
+}
+
+/* ===== Scroll Animations ===== */
+.fade-in {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 /* ===== Responsive ===== */
