@@ -68,4 +68,44 @@ document.addEventListener('DOMContentLoaded', () => {
 
   sections.forEach(section => sectionObserver.observe(section));
 
+  // ===== GSAP Animations (if available) =====
+  const initGSAP = () => {
+    if (typeof gsap === 'undefined') return;
+
+    // Hero entrance
+    const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+    tl.from('.hero-name', { opacity: 0, y: 40, duration: 1, delay: 0.2 })
+      .from('.hero-tagline', { opacity: 0, y: 30, duration: 0.8 }, '-=0.5')
+      .from('.hero-intro', { opacity: 0, y: 30, duration: 0.8 }, '-=0.5')
+      .from('.cta-group .btn', { opacity: 0, y: 20, duration: 0.6, stagger: 0.15 }, '-=0.4');
+
+    // ScrollTrigger for sections
+    if (typeof ScrollTrigger !== 'undefined') {
+      gsap.registerPlugin(ScrollTrigger);
+
+      gsap.utils.toArray('.project-card').forEach((card, i) => {
+        gsap.fromTo(card,
+          { opacity: 0, y: 40 },
+          { scrollTrigger: { trigger: card, start: 'top 85%' },
+            opacity: 1, y: 0, duration: 0.7, delay: i * 0.15, clearProps: 'all' }
+        );
+      });
+
+      gsap.utils.toArray('.skill-category').forEach((cat, i) => {
+        gsap.fromTo(cat,
+          { opacity: 0, y: 30 },
+          { scrollTrigger: { trigger: cat, start: 'top 85%' },
+            opacity: 1, y: 0, duration: 0.6, delay: i * 0.1, clearProps: 'all' }
+        );
+      });
+    }
+  };
+
+  // Wait for GSAP to load (deferred scripts)
+  if (typeof gsap !== 'undefined') {
+    initGSAP();
+  } else {
+    window.addEventListener('load', initGSAP);
+  }
+
 });

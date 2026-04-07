@@ -182,6 +182,13 @@ h3 {
   text-align: center;
   position: relative;
   padding: 2rem 1.5rem;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
 }
 
 .hero-content {
@@ -394,6 +401,12 @@ h3 {
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 2rem;
+  transition: all var(--transition);
+}
+
+.skill-category:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-hover);
 }
 
 .skill-category h3 {
@@ -419,6 +432,13 @@ h3 {
   font-size: 0.825rem;
   color: var(--text-primary);
   font-weight: 500;
+  transition: all var(--transition);
+}
+
+.badge:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: var(--border-hover);
+  transform: translateY(-2px);
 }
 
 /* ===== Contact ===== */
@@ -448,6 +468,7 @@ h3 {
 .contact-item:hover {
   color: var(--text-primary);
   border-color: var(--border-hover);
+  transform: translateY(-2px);
 }
 
 /* ===== Footer ===== */
@@ -520,5 +541,10 @@ h3 {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
+  }
+
+  .fade-in {
+    opacity: 1;
+    transform: none;
   }
 }
