@@ -7,6 +7,9 @@
   --text-primary: #e8e8e8;
   --text-secondary: #888888;
   --text-tertiary: #555555;
+  --orange: #e8734a;
+  --orange-dim: rgba(232, 115, 74, 0.12);
+  --orange-glow: rgba(232, 115, 74, 0.25);
   --border: rgba(255, 255, 255, 0.08);
   --border-hover: rgba(255, 255, 255, 0.16);
   --font-heading: 'Playfair Display', Georgia, serif;
@@ -42,7 +45,7 @@ body {
 }
 
 ::selection {
-  background: var(--text-secondary);
+  background: var(--orange);
   color: #fff;
 }
 
@@ -189,6 +192,26 @@ h3 {
   position: absolute;
   inset: 0;
   z-index: 0;
+  mask: radial-gradient(50% 50%, transparent 0%, transparent 40%, #0c0c0c 80%);
+  -webkit-mask: radial-gradient(50% 50%, transparent 0%, transparent 40%, #0c0c0c 80%);
+}
+
+.hero-bg::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: max(900px, 60vw);
+  height: max(900px, 60vw);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(232, 115, 74, 0.06) 0%, rgba(232, 115, 74, 0.02) 40%, transparent 70%);
+  animation: pulseGlow 10s ease-in-out infinite;
+}
+
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.6; transform: translate(-50%, -50%) scale(1); }
+  50% { opacity: 1; transform: translate(-50%, -50%) scale(1.05); }
 }
 
 .hero-content {
@@ -206,14 +229,14 @@ h3 {
 
 .hero-tagline {
   font-size: clamp(1rem, 2vw, 1.15rem);
-  color: var(--text-secondary);
+  color: var(--orange);
   margin-bottom: 0.5rem;
   font-weight: 400;
 }
 
 .hero-intro {
   font-size: 0.9rem;
-  color: var(--text-secondary);
+  color: var(--text-primary);
   margin-bottom: 2.5rem;
 }
 
@@ -240,13 +263,14 @@ h3 {
 }
 
 .btn-primary {
-  background: var(--text-primary);
-  color: var(--bg);
+  background: var(--orange);
+  color: #fff;
 }
 
 .btn-primary:hover {
+  background: #d4623b;
+  box-shadow: 0 4px 20px var(--orange-glow);
   transform: translateY(-1px);
-  box-shadow: var(--shadow-md);
 }
 
 .btn-secondary {
@@ -256,7 +280,10 @@ h3 {
 }
 
 .btn-secondary:hover {
-  border-color: var(--border-hover);
+  border-color: var(--orange);
+  color: var(--orange);
+  background: var(--orange-dim);
+  box-shadow: 0 4px 20px var(--orange-glow);
   transform: translateY(-1px);
 }
 
@@ -295,12 +322,13 @@ h3 {
   border-radius: var(--radius);
   padding: 2rem 2rem 1.75rem;
   transition: all var(--transition);
+  position: relative;
 }
 
 .project-card:hover {
   transform: translateY(-3px);
-  box-shadow: var(--shadow-lg);
-  border-color: var(--border-hover);
+  box-shadow: var(--shadow-lg), 0 0 0 1px rgba(232, 115, 74, 0.1);
+  border-color: rgba(232, 115, 74, 0.25);
 }
 
 .card-header {
@@ -313,9 +341,9 @@ h3 {
 .card-number {
   font-family: var(--font-mono);
   font-size: 0.75rem;
-  color: var(--text-secondary);
+  color: var(--orange);
   font-weight: 400;
-  background: var(--bg);
+  background: var(--orange-dim);
   padding: 4px 10px;
   border-radius: var(--radius-full);
 }
@@ -368,7 +396,7 @@ h3 {
   width: 5px;
   height: 5px;
   border-radius: 50%;
-  background: var(--text-secondary);
+  background: var(--orange);
   transform: translateY(-50%);
 }
 
@@ -405,14 +433,14 @@ h3 {
 }
 
 .skill-category:hover {
-  box-shadow: var(--shadow-md);
-  border-color: var(--border-hover);
+  box-shadow: 0 4px 20px rgba(232, 115, 74, 0.08);
+  border-color: rgba(232, 115, 74, 0.25);
 }
 
 .skill-category h3 {
   font-size: 0.75rem;
   margin-bottom: 1.25rem;
-  color: var(--text-secondary);
+  color: var(--orange);
   text-transform: uppercase;
   letter-spacing: 0.12em;
   font-weight: 600;
@@ -436,9 +464,11 @@ h3 {
 }
 
 .badge:hover {
-  background: rgba(255, 255, 255, 0.06);
-  border-color: var(--border-hover);
+  background: var(--orange-dim);
+  color: var(--orange);
+  border-color: rgba(232, 115, 74, 0.25);
   transform: translateY(-2px);
+  box-shadow: 0 2px 12px rgba(232, 115, 74, 0.1);
 }
 
 /* ===== Contact ===== */
@@ -466,8 +496,9 @@ h3 {
 }
 
 .contact-item:hover {
-  color: var(--text-primary);
-  border-color: var(--border-hover);
+  color: var(--orange);
+  border-color: rgba(232, 115, 74, 0.25);
+  box-shadow: 0 4px 20px rgba(232, 115, 74, 0.08);
   transform: translateY(-2px);
 }
 
@@ -493,6 +524,7 @@ h3 {
 }
 
 /* ===== Responsive ===== */
+
 @media (min-width: 768px) {
   .projects-grid {
     grid-template-columns: repeat(3, 1fr);
