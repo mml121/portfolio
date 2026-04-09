@@ -12,6 +12,8 @@
 </head>
 <body>
 
+  <canvas id="dot-grid"></canvas>
+
   <!-- Navigation -->
   <header class="navbar" id="navbar">
     <nav class="nav-container">
@@ -34,6 +36,7 @@
   <section id="hero" class="hero">
     <div class="hero-bg"></div>
     <div class="hero-content">
+      <p class="hero-label">Portfolio &mdash; 2026</p>
       <h1 class="hero-name">Mohammed M.L</h1>
       <p class="hero-tagline">Building intelligent systems at the intersection of AI and quantitative thinking.</p>
       <p class="hero-intro">Second-year Computer Science &amp; AI student at Manipal Institute of Technology.</p>
@@ -42,19 +45,29 @@
         <a href="#contact" class="btn btn-secondary">Contact Me</a>
       </div>
     </div>
+    <a href="#about" class="scroll-hint" aria-label="Scroll down">
+      <svg width="16" height="24" viewBox="0 0 16 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="1" y="1" width="14" height="22" rx="7"/>
+        <line x1="8" y1="6" x2="8" y2="10" class="scroll-dot"/>
+      </svg>
+    </a>
   </section>
+
+  <div class="section-divider"></div>
 
   <!-- About Section -->
   <section id="about" class="section">
-    <h2 class="section-title fade-in">About</h2>
+    <h2 class="section-title fade-in">About<span class="title-dot">.</span></h2>
     <div class="about-content fade-in">
       <p>I'm drawn to problems that sit at the edge of what machines can learn and what markets can reveal. My interest in AI and machine learning grew out of a broader fascination with systems thinking — the same mindset that helped me score in the 99th percentile on JEE Mains. As Vice President of the IT Council at DPS Bangalore South (2023–24), I organized technical initiatives and led teams as Event Head for TechSprint 2022 and 2023. Today, I channel that energy into building projects that bridge theory and application, from atomic orbital visualization to financial portfolio optimization.</p>
     </div>
   </section>
 
+  <div class="section-divider"></div>
+
   <!-- Projects Section -->
   <section id="projects" class="section">
-    <h2 class="section-title fade-in">Projects</h2>
+    <h2 class="section-title fade-in">Projects<span class="title-dot">.</span></h2>
     <div class="projects-grid">
 
       <article class="project-card">
@@ -126,9 +139,11 @@
     </div>
   </section>
 
+  <div class="section-divider"></div>
+
   <!-- Skills Section -->
   <section id="skills" class="section">
-    <h2 class="section-title fade-in">Skills</h2>
+    <h2 class="section-title fade-in">Skills<span class="title-dot">.</span></h2>
     <div class="skills-grid">
 
       <div class="skill-category">
@@ -176,9 +191,11 @@
     </div>
   </section>
 
+  <div class="section-divider"></div>
+
   <!-- Contact Section -->
   <section id="contact" class="section">
-    <h2 class="section-title fade-in">Contact</h2>
+    <h2 class="section-title fade-in">Contact<span class="title-dot">.</span></h2>
     <div class="contact-wrapper fade-in">
 
       <div class="contact-links">
